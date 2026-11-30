@@ -1,0 +1,12 @@
+<!ELEMENT catalogo (producto+)>
+<!ATTLIST catalogo moneda CDATA #REQUIRED>
+<!ELEMENT producto (nombre, categoria, material, origen, descripcion, precio, disponibilidad, color)>
+<!ATTLIST producto id ID #REQUIRED>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT categoria (#PCDATA)>
+<!ELEMENT material (#PCDATA)>
+<!ELEMENT origen (#PCDATA)>
+<!ELEMENT descripcion (#PCDATA)>
+<!ELEMENT precio (#PCDATA)>
+<!ELEMENT disponibilidad (#PCDATA)>
+<!ELEMENT color (#PCDATA)>
