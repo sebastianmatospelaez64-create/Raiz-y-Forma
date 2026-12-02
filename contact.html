@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4ee">
+  <meta name="description" content="Contacta con Raíz & Forma. Cuéntanos qué tienes en mente y te responderemos pronto.">
+  <title>Contacto — Raíz & Forma</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+  <script src="contact.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Raíz y Forma, inicio">
+      <span class="brand-mark" aria-hidden="true">R<span>&</span>F</span>
+      <span class="brand-name">raíz <span>&</span> forma</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-toggle-label">Menú</span><span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+      <a class="nav-link" href="index.html">Inicio</a>
+      <a class="nav-link" href="about.html">Nosotros</a>
+      <a class="nav-link" href="catalog.html">Catálogo</a>
+      <a class="nav-cta active" aria-current="page" href="contact.html">Hablemos <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="contact-layout">
+      <div class="contact-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Estamos para escucharte</p>
+        <h1>Hablemos de<br><em>lo que imaginas.</em></h1>
+        <p class="page-lead">¿Tienes una pregunta, una idea para colaborar o simplemente quieres saludar? Escríbenos.</p>
+        <div class="contact-details">
+          <div><span class="detail-label">Correo</span><a href="mailto:hola@raizyforma.example">hola@raizyforma.example <span aria-hidden="true">↗</span></a></div>
+          <div><span class="detail-label">Horario</span><p>Lunes a viernes · 9:00–17:00</p></div>
+          <div><span class="detail-label">Tiempo de respuesta</span><p>Normalmente dentro de 2 días hábiles.</p></div>
+        </div>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <p class="form-intro">Cuéntanos un poco <span aria-hidden="true">✳</span></p>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="name">Tu nombre <span aria-hidden="true">*</span></label>
+            <input id="name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="80" placeholder="¿Cómo te llamas?">
+          </div>
+          <div class="form-field">
+            <label for="email">Tu correo <span aria-hidden="true">*</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="nombre@correo.com">
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="topic">¿Sobre qué quieres hablar?</label>
+          <select id="topic" name="topic">
+            <option value="consulta">Una consulta</option>
+            <option value="colaboracion">Una colaboración</option>
+            <option value="pedido">Un pedido</option>
+            <option value="otro">Otro tema</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="message">Tu mensaje <span aria-hidden="true">*</span></label>
+          <textarea id="message" name="message" rows="5" required minlength="10" maxlength="2000" placeholder="Escribe aquí tu mensaje..."></textarea>
+        </div>
+        <label class="consent-field"><input type="checkbox" name="consent" required><span>Confirmo que puedo ser contactado/a para responder a este mensaje. <span aria-hidden="true">*</span></span></label>
+        <button class="button button-dark form-submit" type="submit">Enviar mensaje <span aria-hidden="true">↗</span></button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        <p class="form-note">Formulario de demostración académica: la validación funciona, pero no se envían ni almacenan datos.</p>
+      </form>
+    </section>
+
+    <section class="contact-bottom">
+      <p>Elegir menos también puede ser una forma de cuidarnos.</p><span aria-hidden="true">✳</span>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="index.html">raíz <span>&</span> forma<span class="footer-period">.</span></a>
+    <p>Objetos para una vida más consciente.</p>
+    <nav aria-label="Navegación del pie de página"><a href="about.html">Nosotros</a><a href="catalog.html">Catálogo</a><a href="contact.html">Contacto</a></nav>
+    <small>© 2025 Raíz & Forma. Proyecto académico.</small>
+  </footer>
+</body>
+</html>
